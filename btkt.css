@@ -1,0 +1,52 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+.container{
+   width: 100%;
+   height: 100px;
+   background-color:blue;
+   margin:auto;
+   border-radius: 10px;
+  
+}
+.h1{
+    text-align: center;
+   
+}
+.p{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.menu{
+    width: 100%;
+    height: 50px;
+    background-color: #f0f0f0;
+    margin-top: 20px;
+}
+
+.link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.link a{
+    margin: 0 15px;
+}
+
+.Giới thiệu{
+    width: 100%;
+    height: auto;
+    background-color: #e8e8e8;
+    margin-top: 20px;
+}
+
+.cam kết{
+    width: 100%;
+    height: auto;
+    background-color: #d8d8d8;
+    margin-top: 20px;
+}
